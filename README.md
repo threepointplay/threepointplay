@@ -1,16 +1,15 @@
-## Hi there 👋
+I develop practical applications that combine full-stack engineering, algorithms, and analytical problem-solving.
 
-<!--
-**threepointplay/threepointplay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured Project
 
-Here are some ideas to get you started:
+### [BarBuddy Showcase](YOUR_BARBUDDY_REPO_URL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A real-time bar operations platform built with **React, TypeScript, Python, FastAPI, and WebSockets**. Features intelligent task scheduling, resource allocation, and hybrid MILP/heuristic optimization.
+
+*Public showcase of selected implementations and technical documentation from a larger privately maintained application.*
+
+## Other Showcased Projects
+
+- **[Workforce Optimizer](https://github.com/threepointplay/workforce-optimizer)** — Constraint-based scheduling using a custom Edmonds–Karp max-flow algorithm and mixed-integer programming.
+- **[Reconcile Engine](https://github.com/threepointplay/reconcile-engine)** — Automated financial reconciliation using Python and DuckDB SQL, with integrity checks and auditable reporting.
+- **[Model Reliability Lab](https://github.com/threepointplay/model-reliability-lab)** — Machine learning evaluation focused on calibration, data leakage, statistical uncertainty, and distribution shift.
