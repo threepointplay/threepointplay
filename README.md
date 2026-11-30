@@ -2,7 +2,7 @@ I develop practical applications that combine full-stack engineering, machine le
 
 ## Featured Project
 
-### [BarBuddy Showcase](YOUR_BARBUDDY_REPO_URL)
+### [BarBuddy Showcase](https://github.com/threepointplay/barbuddy-showcase)
 
 A real-time bar operations platform built with **React, TypeScript, Python, FastAPI, and WebSockets**. Features intelligent task scheduling, resource allocation, and hybrid MILP/heuristic optimization.
 
