@@ -1,4 +1,4 @@
-I develop practical applications that combine full-stack engineering, algorithms, and analytical problem-solving.
+I develop practical applications that combine full-stack engineering, machine learning, algorithms, and analytical problem-solving.
 
 ## Featured Project
 
