@@ -8,6 +8,8 @@ I'm also a competitive basketball center, part-time bartender, and big-time Rapt
 
 A real-time proprietary bar operations platform built with **React, TypeScript, Python, FastAPI, and WebSockets**. Features intelligent task scheduling, resource allocation, and hybrid MILP/heuristic optimization.
 
+[Watch the product demo here](https://www.youtube.com/watch?v=42BzI1JLZ08)
+
 *Public showcase of selected implementations and technical documentation from a larger privately maintained proprietary application.*
 
 ## Other Showcased Projects
