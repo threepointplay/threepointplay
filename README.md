@@ -13,7 +13,6 @@ A real-time proprietary bar operations platform built with **React, TypeScript, 
 *Public showcase of selected implementations and technical documentation from a larger privately maintained proprietary application.*
 
 ## Other Showcased Projects
-
+- **[Reconcile Engine](https://github.com/threepointplay/reconcile-engine)** — LLM-driven automated financial reconciliation using Python and DuckDB SQL, with integrity checks and auditable reporting.
 - **[Workforce Optimizer](https://github.com/threepointplay/workforce-optimizer)** — Constraint-based scheduling using a custom Edmonds–Karp max-flow algorithm and mixed-integer programming.
-- **[Reconcile Engine](https://github.com/threepointplay/reconcile-engine)** — Automated financial reconciliation using Python and DuckDB SQL, with integrity checks and auditable reporting.
 - **[Model Reliability Lab](https://github.com/threepointplay/model-reliability-lab)** — Machine learning evaluation focused on calibration, data leakage, statistical uncertainty, and distribution shift.
