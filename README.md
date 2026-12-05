@@ -1,4 +1,4 @@
-I develop practical applications that combine full-stack engineering, machine learning, algorithms, and analytical problem-solving. 
+I develop practical applications that combine full-stack engineering, machine learning and deep learning, algorithms, and analytical problem-solving. 
 
 I'm also a competitive basketball center, part-time bartender, and big-time Raptors fan.
 
