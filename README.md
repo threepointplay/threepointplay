@@ -17,6 +17,5 @@ A real-time proprietary bar operations platform built with **React, TypeScript, 
 A full-stack LLM-powered financial reconciliation and exception management platform built with **Java, Spring Boot, Angular, TypeScript, PostgreSQL, Python, and DuckDB SQL**. Features REST APIs, LLM API integration, durable asynchronous job processing, transactional financial controls, auditable human review, and Docker-based deployment.
 
 ## Other Showcased Projects
-
-- **[Workforce Optimizer](https://github.com/threepointplay/workforce-optimizer)** — Constraint-based scheduling using a custom Edmonds–Karp max-flow algorithm and mixed-integer programming.
 - **[Model Reliability Lab](https://github.com/threepointplay/model-reliability-lab)** — Machine learning evaluation focused on calibration, data leakage, statistical uncertainty, and distribution shift.
+- **[Workforce Optimizer](https://github.com/threepointplay/workforce-optimizer)** — Constraint-based scheduling using a custom Edmonds–Karp max-flow algorithm and mixed-integer programming.
