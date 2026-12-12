@@ -14,7 +14,7 @@ A real-time proprietary bar operations platform built with **React, TypeScript, 
 
 ### [Reconcile Engine](https://github.com/threepointplay/reconcile-engine)
 
-A full-stack financial reconciliation and exception management platform built with **Java, Spring Boot, Angular, TypeScript, PostgreSQL, Python, and DuckDB SQL**. Features REST APIs, LLM API integration, durable asynchronous job processing, transactional financial controls, auditable human review, and Docker-based deployment.
+A full-stack LLM-powered financial reconciliation and exception management platform built with **Java, Spring Boot, Angular, TypeScript, PostgreSQL, Python, and DuckDB SQL**. Features REST APIs, LLM API integration, durable asynchronous job processing, transactional financial controls, auditable human review, and Docker-based deployment.
 
 ## Other Showcased Projects
 
